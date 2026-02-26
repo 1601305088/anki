@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir)",
+      "Bash(npm init -y)",
+      "Bash(npm install next@latest react@latest react-dom@latest better-sqlite3)",
+      "Bash(npm install -D tailwindcss postcss autoprefixer)",
+      "Bash(npx tailwindcss init -p)",
+      "Bash(timeout:*)",
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(if exist node_modulesnext echo Next.js installed)",
+      "Bash(if exist node_modulesreact echo React installed)",
+      "Bash(if exist node_modulesbetter-sqlite3 echo SQLite installed)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm cache clean:*)",
+      "Bash(npm config set registry https://registry.npmmirror.com)",
+      "Bash(findstr:*)",
+      "Bash(npm config set:*)",
+      "Bash(npm run dev:*)",
+      "Bash(set NODE_OPTIONS=--max-old-space-size=4096)",
+      "Bash(cmd /c:*)",
+      "Bash($env:NODE_OPTIONS=\"--max-old-space-size=4096\")",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(test:*)"
+    ]
+  }
+}

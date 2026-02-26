@@ -1,0 +1,10 @@
+.env.local
+node_modules/
+.next/
+nul
+# Backup files with secrets
+src/app/study/page.backup.*
+src/app/study/page - ??*.js
+src/app/api/transcribe/route.backup.*
+src/app/api/transcribe/route - ??.js
+src/app/api/transcribe/30-route.js

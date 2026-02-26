@@ -1,0 +1,1865 @@
+[
+  {
+    "id": "1768427617131-0",
+    "front": "很简单对不对？但你再仔细审审题，就会发现，少了两个保险，这是怎么回事？\n别急，不是笔误，前面算出来的，只是你自己缴的那部分，公司还帮你缴了大头，看张图就明白了。\n自己只用缴三险一金，从工资里扣：养老8%，失业0.5%，医疗2%，公积金5%。\n公司需额外帮你缴全套，不算在工资里,但缴纳比例按你工资的缴费基数算：养老16%，公积金5%，失业0.5%，工伤0.16%，生育1%，医疗9.5%。\n\n所以你自己的加上公司缴的，才是总的五险一金。",
+    "back": "It's simple, right? But if you look at the question more closely, you'll notice that two insurances are missing. What happened?\n\nDon't worry, it's not a typo. The calculation above only shows your own contribution. The company pays the majority of the difference. A diagram will make it clear.\n\nYou only need to pay three types of insurance and one housing fund, deducted from your salary: pension 8%, unemployment 0.5%, medical 2%, and housing fund 5%.\n\nThe company pays the full amount separately, not included in your salary, but the contribution rate is calculated based on your salary's contribution base: pension 16%, housing fund 5%, unemployment 0.5%, work injury 0.16%, maternity 1%, and medical 9.5%.\n\nTherefore, your own contribution plus the company's contribution equals the total five insurances and one housing fund.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-04T11:12:48.228Z",
+    "createdAt": "2026-01-14T21:53:37.131Z",
+    "successCount": 11,
+    "dailySuccess": {
+      "date": "2026-02-04",
+      "count": 9
+    }
+  },
+  {
+    "id": "1768438960593-0",
+    "front": "你的工资比下限低就按下限算，你赚的钱超了上限就按上限算。\n缴费基数就在中间的范围内，按这个数算五险一金。\n不高不低怎么办？那你的工资就是基数",
+    "back": "If your salary is lower than the lower limit, it will be calculated based on the lower limit; if your salary exceeds the upper limit, it will be calculated based on the upper limit.\n\nThe contribution base will be within the middle range, and this will be used to calculate your social insurance and housing fund contributions.\n\nWhat if it's neither high nor low? Then your salary will be the base.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:46:23.690Z",
+    "createdAt": "2026-01-15T01:02:40.593Z"
+  },
+  {
+    "id": "1768573492085-0",
+    "front": "怎么算的呢？\n比如2019年你在上海工作，工资正好在基数范围里：\n到手前的工资就像这张饼，五险一金就从这张饼里切出来.切饼的比例就叫缴费比例再出去税，剩下的饼就是到手的工资了",
+    "back": "How is it calculated?\n\nFor example, if you worked in Shanghai in 2019 and your salary fell within the base salary range: Your take-home pay is like this pie. Social insurance and housing fund contributions are taken from this pie. The percentage from which the pie is taken is called the contribution rate. After deducting taxes, the remaining portion is your take-home pay.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-03T11:37:23.076Z",
+    "createdAt": "2026-01-16T14:24:52.085Z",
+    "successCount": 20,
+    "dailySuccess": {
+      "date": "2026-02-03",
+      "count": 20
+    }
+  },
+  {
+    "id": "1768573564940-0",
+    "front": "纯色",
+    "back": "solid color",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-03T11:38:27.804Z",
+    "createdAt": "2026-01-16T14:26:04.940Z",
+    "successCount": 3,
+    "dailySuccess": {
+      "date": "2026-02-03",
+      "count": 3
+    }
+  },
+  {
+    "id": "1769325600850-0",
+    "front": "我们缴的五险一金，最后去了这两个地方：\n统筹基金：公司帮你缴的进这里，国家统一管着，谁有需要给谁。\n个人账户：自己缴的那部分，留着自己用。\n具体怎么用还得一个个看：\n1.养老保险：咋们现在缴的钱都进了养老保险基金，国家用这钱给现在的老年人养老。\n等你退休了，才能领养老金，但想领钱还有个条件：\n退休前，养老保险缴满15年",
+    "back": "The five social insurances and one housing fund we pay end up in two places:\n* **Pooled Fund:** The company's contributions go into this fund, managed by the government. It's allocated to whoever needs it.\n* **Personal Account:** Your own contributions are kept for your personal use.\n* **Specific Usage:** It depends on the specific fund:\n* **Pension Insurance:** The money we pay goes into the pension insurance fund, which the government uses to support current retirees.\n* **You can only receive a pension after retirement, but there's a condition:** You must have paid into pension insurance for at least 15 years before retirement.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T15:55:58.333Z",
+    "createdAt": "2026-01-25T07:20:00.850Z"
+  },
+  {
+    "id": "1769351660792-0",
+    "front": "其中涉及小学乘法内容，成年人请在小学生的陪同下谨慎观看!\n首先记住一个公式：缴费基数 × 缴费比例 =应缴的钱。\n看不懂不要紧，拆开来看，啥叫缴费基数呢？\n一个城市里，有人赚得多，有人赚得少，但总有一个平均工资。\n然后按这玩意儿，弄一个下限和一个上限。",
+    "back": "This content involves elementary school multiplication; adults should view with caution and accompanied by elementary school students!\n\nFirst, remember this formula: Contribution base × Contribution rate = Amount to be paid.\n\nDon't worry if you don't understand; let's break it down. What is the contribution base?\n\nIn a city, some people earn more, some earn less, but there's always an average wage.\n\nThen, based on this, we set a lower limit and an upper limit.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-04T16:01:23.315Z",
+    "createdAt": "2026-01-25T14:34:20.792Z",
+    "successCount": 29,
+    "dailySuccess": {
+      "date": "2026-02-04",
+      "count": 29
+    }
+  },
+  {
+    "id": "1769351744038-0",
+    "front": "三、五险一金是怎么交的\n看到这里，问题来了，咱们每个月工资里的钱是怎么缴的呢？\n既然你诚心诚意地问了，那混子哥就大发慈悲帮你算算。",
+    "back": "III. How are the Five Social Insurances and One Housing Fund Contributed?\n\nNow that you've read this far, the question arises: how are the contributions from our monthly salaries made?\n\nSince you've asked so sincerely, then I'll mercifully calculate it for you.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-05T15:34:29.560Z",
+    "createdAt": "2026-01-25T14:35:44.038Z",
+    "successCount": 22,
+    "dailySuccess": {
+      "date": "2026-02-05",
+      "count": 22
+    }
+  },
+  {
+    "id": "1769351797238-0",
+    "front": "德国国会开始镇压工人运动，但是没什么用，反而让工人更团结了。\n作为已婚男士，凭借多年的育儿经验，俾大爷很清楚，面对叛逆期的熊孩子，越是镇压他们，他们反而越起劲，所以他决定发福利安抚工人，连发三条法案：工人医疗保险法，事故保险法，养老保险法。\n这些法案有什么用呢？\n比如，平时政府、工厂、工人各拿出点钱来存在一起，哪个工人出意外了，就拿钱出来，让他能维持生活，大概是这样。",
+    "back": "The German parliament began suppressing the labor movement, but to no avail; it only strengthened the workers' unity.\n\nAs a married man with years of parenting experience, Mr. Bi knew very well that the more you suppressed rebellious teenagers, the more energetic they became. Therefore, he decided to provide welfare to appease the workers, enacting three laws: the Workers' Medical Insurance Law, the Accident Insurance Law, and the Pension Insurance Law.\n\nWhat were the benefits of these laws?\n\nFor example, the government, factories, and workers would each contribute a sum of money; if a worker had an accident, they would receive a sum to help them maintain their livelihood—something like that.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-05T15:34:32.613Z",
+    "createdAt": "2026-01-25T14:36:37.238Z"
+  },
+  {
+    "id": "1769351827917-0",
+    "front": "这个时候英国的心情，大概是这样的：\n上课迟到是你，\n抄我卷子是你，\n期末一看成绩，\n居然是你考第一！\n社保在德国诞生，后来增加了失业保险和生育保险，成了咱们熟悉的五险，扩\n散到全世界。",
+    "back": "At this point, Britain's feelings were probably like this: \"You were the one who was late for class, you were the one who copied my test, and when I looked at the grades at the end of the semester, you were...incredibly, you got first place!\"\n\nSocial security originated in Germany, and later unemployment and maternity insurance were added, becoming the familiar five social insurances, which have spread worldwide.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-05T18:02:47.959Z",
+    "createdAt": "2026-01-25T14:37:07.917Z",
+    "successCount": 16,
+    "dailySuccess": {
+      "date": "2026-02-06",
+      "count": 5
+    }
+  },
+  {
+    "id": "1769351850635-0",
+    "front": "工人们没后顾之忧了，干起活儿来更带劲，德国经济路雄起。\n现代社保制度从此诞生了!\n社保在英国萌芽，却被别人弯道超车，德国抢先立法成了开创者。",
+    "back": "With their worries gone, the workers worked with even greater enthusiasm, propelling the German economy forward.\n\nThe modern social security system was born! While social security began to take shape in Britain, it was overtaken by others; Germany took the lead in legislation, becoming the pioneer.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-05T23:11:59.477Z",
+    "createdAt": "2026-01-25T14:37:30.635Z",
+    "successCount": 10,
+    "dailySuccess": {
+      "date": "2026-02-06",
+      "count": 10
+    }
+  },
+  {
+    "id": "1769351898756-0",
+    "front": "德国统一后，开始疯狂发展经济赚钱，建工厂、压榨工人。这样一来，问题也就出现了：\n工厂里的机器越来越复杂，一不留神就出人命：\n工人们没啥财产啊，养活一家老小全靠工资，出意外、下岗、老了干不动了，怎么办？\n想到这些，工人们很不开心，开始罢工抗议。\n德国政府急了：你们闹什么闹，再闹可别怪我不客气了!",
+    "back": "After German reunification, Germany embarked on a frenzied economic development program, building factories and exploiting its workers. This led to several problems: factory machinery became increasingly complex, increasing the risk of accidents and even fatalities; workers had little property, relying entirely on their wages to support their families. What would happen if they suffered accidents, lost their jobs, or grew too old to work?\n\nThinking about these issues, the workers were unhappy and began striking in protest.\n\nThe German government became alarmed: \"What are you doing? If you keep this up, don't blame me for being ruthless!\"",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-06T09:39:57.503Z",
+    "createdAt": "2026-01-25T14:38:18.756Z",
+    "successCount": 10,
+    "dailySuccess": {
+      "date": "2026-02-06",
+      "count": 10
+    }
+  },
+  {
+    "id": "1769351933897-0",
+    "front": "德国当时是分裂的。有一天冒出来一个铁血宰相，他就是著名的俾斯麦。\n俾大爷号称德国小钢炮，一不留神就统一了德国\n\n老子吃的是草，挤出来的是铁！",
+    "back": "Germany was divided at the time. Then one day, a powerful Chancellor emerged – the famous Bismarck.\n\nBismarck, known as the \"German Gunner,\" unified Germany almost effortlessly.\n\n\"I eat grass, but I produce iron!\"",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-06T11:30:35.624Z",
+    "createdAt": "2026-01-25T14:38:53.897Z",
+    "successCount": 10,
+    "dailySuccess": {
+      "date": "2026-02-06",
+      "count": 10
+    }
+  },
+  {
+    "id": "1769351972932-0",
+    "front": "我猜，大概是因为那些年的北京——都在涮羊肉吧！\n而社保真正诞生，是在德国。当时英国工业革命的春风吹遍了欧洲。其中有个屯——德国，也进行了工业化，有了工人。",
+    "back": "I guess it's because back then, everyone in Beijing was eating hot pot!\n\nBut social security truly originated in Germany. At that time, the winds of the British Industrial Revolution were sweeping across Europe. One region in particular—Germany—also industrialized and developed a workforce.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-06T12:44:23.472Z",
+    "createdAt": "2026-01-25T14:39:32.931Z",
+    "successCount": 15,
+    "dailySuccess": {
+      "date": "2026-02-06",
+      "count": 15
+    }
+  },
+  {
+    "id": "1769351995183-0",
+    "front": "“喜羊羊”在英国能带来工业革命，而同时期，咱们中国的乾隆王朝的羊也不少，为啥没有工业革命？\n\n我猜，大概是因为那些年的北京——都在涮羊肉吧！",
+    "back": "\"Pleasant Goat\" sparked the Industrial Revolution in Britain, but during the same period, China's Qianlong Emperor's reign also had a large sheep population, so why didn't it lead to an Industrial Revolution?\n\nI guess it's because back then, Beijing was all about hot pot with mutton!",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-06T17:13:10.520Z",
+    "createdAt": "2026-01-25T14:39:55.183Z",
+    "successCount": 21,
+    "dailySuccess": {
+      "date": "2026-02-07",
+      "count": 11
+    }
+  },
+  {
+    "id": "1769352042785-0",
+    "front": "所以英国干的事其实是接济穷人的事儿，还不算社保，目的主要是解决农村流动人口的就业问题。",
+    "back": "So what Britain did was actually to help the poor, not to mention social security; the main purpose was to solve the employment problem of the rural migrant population.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-07T08:03:17.156Z",
+    "createdAt": "2026-01-25T14:40:42.785Z",
+    "successCount": 11,
+    "dailySuccess": {
+      "date": "2026-02-07",
+      "count": 11
+    }
+  },
+  {
+    "id": "1769352068070-0",
+    "front": "事情简单得很，一边是羊多了，纺织业雄起，英国突然很“蒸汽”，发明了很多机器，工厂变多，需要更多的人干活，这叫工业革命。\n\n另一边是流浪的农民，光靠救济活不下去，于是大家一窝蜂地进城务工，然后\n诞生了一个新职业：工人。",
+    "back": "The situation is quite simple. On one hand, with an increase in sheep, the textile industry flourished, Britain suddenly became very \"steam-rich,\" inventing many machines, leading to more factories and a greater need for labor—this is known as the Industrial Revolution.\n\nOn the other hand, there were homeless farmers who couldn't survive on welfare alone, so they flocked to the cities to work, giving rise to a new profession: the worker.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-07T13:05:19.540Z",
+    "createdAt": "2026-01-25T14:41:08.070Z",
+    "successCount": 10,
+    "dailySuccess": {
+      "date": "2026-02-07",
+      "count": 10
+    }
+  },
+  {
+    "id": "1769352230921-0",
+    "front": "于是农民惨遭驱赶，到处流浪，社会动荡，英国政府急了，决定颁布条法律管管——这条法律叫济贫法，国家救济穷人。\n\n据说这个就是社保的萌芽，不过社保的创始人不是英国，怎么回事儿呢？",
+    "back": "As a result, the farmers were driven out and forced to wander, leading to social unrest. The British government, in a panic, decided to enact a law to regulate the situation—the Poor Law, a state-provided relief program for the poor.\n\nThis is said to be the precursor to social security. However, the founders of social security were not British. How so?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-08T05:30:06.958Z",
+    "createdAt": "2026-01-25T14:43:50.921Z",
+    "successCount": 12,
+    "dailySuccess": {
+      "date": "2026-02-08",
+      "count": 4
+    }
+  },
+  {
+    "id": "1769352289973-0",
+    "front": "老板，别扯没用的，交社保吗？\n温馨提示：五险一金是国家强制公司缴的公司不给缴就是违法。\n公司给员工缴了社保，大家干起活儿来才没后顾之忧嘛!\n想对五险一金有个全面认识，得先搞懂社保的起源。",
+    "back": "Boss, stop with the nonsense, are you paying social security?\n\nFriendly reminder: The five social insurances and one housing fund are mandatory contributions by the state; companies that don't pay them are breaking the law.\n\nWhen a company pays social security for its employees, everyone can work without worry! To gain a comprehensive understanding of the five social insurances and one housing fund, you first need to understand the origins of social security.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-09T09:13:23.912Z",
+    "createdAt": "2026-01-25T14:44:49.973Z",
+    "successCount": 11,
+    "dailySuccess": {
+      "date": "2026-02-09",
+      "count": 5
+    }
+  },
+  {
+    "id": "1769352310307-0",
+    "front": "别怕，你每个月的工资，有一部分会自动存到一个账户里。这就是住房公积金账户，专门用来帮你买房的。\n\n说完了“一金”，那“五险”又是什么？\n话说咱们上班族，要是出点啥意外，可不得了，下能影响加班，上能拖经济后腿。\n\n公司为了让你好好工作，没有后顾之忧，帮你买了五份保险，也就是五险：养老，医疗，失业，工伤，生育。\n统称社保，生老病死一条龙服务，谁都用得着。人在江湖飘，在你上班赚钱的时候，最怕啥？",
+    "back": "Don't worry, a portion of your monthly salary is automatically deposited into an account. This is your housing provident fund account, specifically used to help you buy a house.\n\nNow that we've talked about \"one fund,\" what about \"five insurances\"?\n\nFor us office workers, if something unexpected happens, it can be disastrous. It could affect overtime work and drag down our finances.\n\nTo ensure you can work without worries, your company provides you with five insurances: pension, medical, unemployment, work injury, and maternity insurance.\n\nCollectively known as social security, it provides a comprehensive service from birth to death, and everyone needs it. When you're working and earning money, what's your biggest fear?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-09T10:55:53.457Z",
+    "createdAt": "2026-01-25T14:45:10.307Z",
+    "successCount": 10,
+    "dailySuccess": {
+      "date": "2026-02-09",
+      "count": 10
+    }
+  },
+  {
+    "id": "1769352357154-0",
+    "front": "三、那些年缴过的“五险一金”到底是什么?\n话说每一个初入职场的年轻人，都会有相同的烦恼：说好税前一万五，发完工资只够吃土，莫名其妙少了一大笔钱，这是怎么回事？\n除了税，少的这笔钱就是我们工作中逃不开的五险一金。\n辛辛苦苦缴了这么多年，但你真的懂五险一金是什么吗？\n一、 五险一金是啥?\n咱们先来捋一下“一金”。话说，这年头大多数人上班挣钱都想买房。但混子哥还不了解你们吗？工资全贡献给GDP了，拿啥买？",
+    "back": "III. What Exactly Are the \"Five Social Insurances and One Housing Fund\" You've Paid Over the Years? Every young person just entering the workforce faces the same dilemma: A pre-tax salary of 15,000 yuan is promised, but after payday, it's barely enough to live on. A large sum of money is inexplicably missing. What happened?\n\nBesides taxes, the missing money is the \"Five Social Insurances and One Housing Fund,\" which we can't escape in our work.\n\nYou've worked so hard paying these contributions for so many years, but do you really understand what the \"Five Social Insurances and One Housing Fund\" are?\n\nI. What are the Five Social Insurances and One Housing Fund?\n\nLet's first clarify the \"One Housing Fund.\" These days, most people who work and earn money want to buy a house. But don't I know you guys? Your entire salary goes to GDP; how are you going to buy one?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-09T10:52:49.226Z",
+    "createdAt": "2026-01-25T14:45:57.154Z"
+  },
+  {
+    "id": "1769354324947-0",
+    "front": "人们交换、欠债什么的，其实玩的都是信用，只要有人相信，贝壳、石头、金银，甚至纸，都能当钱花。\n这就是信用货币理论的一部分。好了，关于钱的起源，就说这么多。\n\n看完后你能明白咱们现在用的钱是怎么来的，有什么趋势，明白日常生活中的一些逻辑，就算经济学入门了。",
+    "back": "When people exchange goods or incur debts, it's all about credit. As long as someone believes in it, seashells, stones, gold, silver, and even paper can be used as money.\n\nThis is part of the theory of fiat money. Okay, that's all for the origin of money.\n\nIf you understand where the money we use today comes from, what trends it has, and grasp some of the logic in daily life after reading this, then you've entered the realm of economics.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 1,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-12T09:47:52.948Z",
+    "createdAt": "2026-01-25T15:18:44.947Z",
+    "successCount": 10,
+    "dailySuccess": {
+      "date": "2026-02-12",
+      "count": 10
+    }
+  },
+  {
+    "id": "1769354346176-0",
+    "front": "比如欠条到了老四手里，就相当于二狗子欠老四债。\n后来，大家也都这么做， 用着用着顺手了，欠条就在村里流通了起来，谁还在乎它原先是谁的？\n事情发展到这一步，大家就会发现：如果所有人都相信张欠条能换东西——这不就是钱吗？\n为什么大家相信这张欠条呢？原来，二狗子人品好，财产多，不管谁拿着欠条来换铁锤，他都给换。\n这种有借有还的品质，就是传说中的——没毛病啊!所以现在越来越多的人开始相信这种说法：信用，信用产生了货币！",
+    "back": "For example, if the IOU ended up in Lao Si's hands, it meant Er Gouzi owed Lao Si a debt.\n\nLater, everyone did the same. As they got used to it, the IOU circulated throughout the village. Who cared whose it originally belonged to?\n\nAt this point, everyone realized: if everyone believed an IOU could be exchanged for something—isn't that money?\n\nWhy did everyone believe in this IOU? Because Er Gouzi was a good person with plenty of money. No matter who came with an IOU to exchange for the hammer, he would do it.\n\nThis quality of repaying debts is what's known as—it makes perfect sense! Therefore, more and more people are beginning to believe this: credit, and credit creates money!",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:19:06.176Z",
+    "createdAt": "2026-01-25T15:19:06.176Z"
+  },
+  {
+    "id": "1769354381065-0",
+    "front": "他们觉得故事应该是这样的：二狗子拿着鸡要换三胖子的铁锤，三胖子虽然不想要鸡，但他还是把铁锤给了\n二狗子，大家都熟，打个欠条就行。\n\n这时，这张欠条的价值，就等于二狗子借的铁锤。\n既然用欠条省事，遇到和铁锤同样值钱的东西，三胖子也直接拿这张欠条换。",
+    "back": "They thought the story should go like this: Er Gouzi offered a chicken to San Pangzi in exchange for his hammer. Although San Pangzi didn't want the chicken, he still gave the hammer to Er Gouzi.\n\nSince they were all acquaintances, a simple IOU would suffice.\n\nAt this point, the value of the IOU was equal to the hammer Er Gouzi had borrowed.\n\nSince using an IOU was convenient, San Pangzi would simply use the IOU to exchange for anything of equal value to the hammer.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:19:41.065Z",
+    "createdAt": "2026-01-25T15:19:41.065Z"
+  },
+  {
+    "id": "1769354428743-0",
+    "front": "发展到后来，人们觉得纸币也麻烦，于是有了方便付款的电子货币。\n看明白了这些知识点，你就会对货币有个大局观，也会知道未来用的钱肯定会大变样。\n就算预测不了会变成什么样，起码能大声说出这条趋势：货币随着经济增长一直在变多!",
+    "back": "As things developed, people found paper money cumbersome, leading to the development of convenient electronic money.\n\nUnderstanding these key points will give you a comprehensive view of money and help you understand that the money you use in the future will definitely change significantly.\n\nEven if you can't predict exactly what it will become, you can at least confidently state this trend: the money supply has been steadily increasing with economic growth!",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:20:28.743Z",
+    "createdAt": "2026-01-25T15:20:28.743Z"
+  },
+  {
+    "id": "1769354479782-0",
+    "front": "这就是金属货币的故事，其靠自己的优势，干掉了实物货币成功上位。\n为此，马克思还发过一条微博：金银天然不是货币，但货币天然是金银。\n看到这里，你就明白货币的套路了吧。经济越来越好，商品就越来越多，这就需要更多的钱去买。\n于是有了比金银更方便带、更方便造的纸币。",
+    "back": "This is the story of metallic currency, which, through its inherent advantages, successfully superseded commodity money.\n\nMarx even tweeted about it: \"Gold and silver are not naturally money, but money is naturally gold and silver.\"\n\nNow you understand the workings of currency. As the economy improves, more and more goods become available, requiring more money to purchase them.\n\nThus, paper money emerged, which was easier to carry and produce than gold and silver.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:21:19.782Z",
+    "createdAt": "2026-01-25T15:21:19.782Z"
+  },
+  {
+    "id": "1769354784556-0",
+    "front": "吕底亚虽然挂了，但这套货币玩法流行了起来，据说欧洲、印度、中国都受了点影响。\n\n这个故事告诉我们一个道理：封建迷信要不得啊!\n在真实的历史中，咱们要明白一个概念，不要一听到银本位、金本位就觉得是顺理成章的，其实它们经历了很漫长的发展过程。\n\n随着开采冶炼技术不停地发展，挖到黄金和白银的量不断增多，这是一个此消彼长的地位变化。",
+    "back": "Although Lydia perished, this monetary system became popular, reportedly influencing Europe, India, and China to some extent.\n\nThis story teaches us a lesson: feudal superstition is unacceptable! In real history, we must understand that the silver and gold standards shouldn't be taken for granted; they underwent a long process of development.\n\nAs mining and smelting technologies continuously advanced, the amount of gold and silver discovered increased, resulting in a shift in their relative importance.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:26:24.556Z",
+    "createdAt": "2026-01-25T15:26:24.556Z"
+  },
+  {
+    "id": "1769354818263-0",
+    "front": "大概公元前500年，有个国家叫吕底亚，这个国家的人很喜欢做生意。\n吕底亚最后一个国王叫克洛伊斯，他在位的时候，同时发行了银币和金币，都能用。\n这叫复本位制，金银都能用，还能互相兑换。\n据说这个国王有个爱好，喜欢给神发红包。有一天他发完红包，问了神一个问题：国王听了，扭头就去找波斯人干仗，结果被反杀。",
+    "back": "Around 500 BC, there was a country called Lydia, whose people were very fond of trade.\n\nThe last king of Lydia was Croesus. During his reign, he issued both silver and gold coins, both of which were accepted.\n\nThis was called bimetallism; gold and silver were both usable and interchangeable.\n\nIt is said that this king had a hobby of giving gifts to the gods. One day, after giving out these gifts, he asked the gods a question. Upon hearing the question, the king turned around and went to war with the Persians, only to be killed in the ensuing conflict.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:26:58.263Z",
+    "createdAt": "2026-01-25T15:26:58.263Z"
+  },
+  {
+    "id": "1769354837496-0",
+    "front": "发现了好东西也不能乱用，国家站出来说，以后不管什么东西，都用金银来定价，像这样：用金银当货币，就叫——金银本位。\n\n用羊当货币就是羊本位，用贝壳当货币就是贝本位，以此类推。当然，刚开始，你会发现大家用得很乱，有时候用白银，有时候用黄金，有时候还用铜。\n\n那么，谁先开始用黄金白银的呢？",
+    "back": "Even when valuable resources are discovered, they can't be used indiscriminately. The government stepped in and declared that from now on, everything would be priced using gold and silver, like this: using gold and silver as currency is called the gold and silver standard.\n\nUsing sheep as currency is the sheep standard, using seashells is the seashell standard, and so on. Of course, initially, you'll find that everyone uses them haphazardly; sometimes silver, sometimes gold, and sometimes copper.\n\nSo, who started using gold and silver first?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:27:17.496Z",
+    "createdAt": "2026-01-25T15:27:17.496Z"
+  },
+  {
+    "id": "1769354859050-0",
+    "front": "实物货币有这样那样的硬伤，有没有更方便、与经济发展更配套的货币呢？后来人们从地里挖到了点东西：\n黄金白银这些金属，能不能当货币呢？\n先来看它们的特点：\n有价值，挖矿要花费很多劳动力和时间。容易分割保存金银熔化后能塑造很多形状。\n有稀缺性，地球上就那么点矿挖一点少一点，但也够用。",
+    "back": "Commodity money has its drawbacks. Is there a more convenient currency, better suited to economic development? Then people discovered something in the ground: metals like gold and silver. Could these be used as currency?\n\nLet's look at their characteristics: They have value; mining them requires a lot of labor and time. They are easy to divide and store; gold and silver can be melted down and molded into many shapes.\n\nThey are scarce; there's only so much ore on Earth—it diminishes with each deposit mined, but there's enough to go around.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:27:39.050Z",
+    "createdAt": "2026-01-25T15:27:39.050Z"
+  },
+  {
+    "id": "1769354880524-0",
+    "front": "古代技术不怎么样，在贝壳上穿个孔都费时费力，所以要造一个合格的贝壳货币，成本很高。\n\n比如中国古代，人们都生活在内陆，没高铁飞机，交通不发达，想用贝壳也不方便。\n\n于是，随着经济越来越好，商品变多，大家就发现，贝壳不够用了。\n\n牛羊、粮食、石头、盐、贝壳等，都曾被用来当作过货币，统称实物货币",
+    "back": "Ancient technology was limited; even drilling a hole in a seashell was time-consuming and laborious, making the creation of a usable seashell currency very costly.\n\nFor example, in ancient China, people lived inland, without high-speed rail or airplanes, and transportation was underdeveloped, making it inconvenient to use seashells.\n\nTherefore, as the economy improved and goods became more abundant, people found that seashells were insufficient.\n\nCattle, sheep, grain, stones, salt, and seashells have all been used as currency at various times, collectively known as commodity money.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:28:00.524Z",
+    "createdAt": "2026-01-25T15:28:00.524Z"
+  },
+  {
+    "id": "1769354898442-0",
+    "front": "在古代，很长一段历史里，贝壳霸占着货币榜榜首，成为当时的主流货币。\n\n这也就是咱们汉字里跟钱有关的，大多数是贝字旁的原因。不过贝壳也有问题。海滩上很多贝壳随便捡，如果你也这么想的话，恭喜你：回答错误。\n\n混子哥要说一个毁三观的知识点：贝壳的问题是太少了!\n不是什么贝壳都能当货币用，不然去海边出个差就一夜暴富了。能用来当货币的贝壳，都有严格的标准。",
+    "back": "In ancient times, for a long period, seashells dominated the monetary hierarchy, becoming the mainstream currency.\n\nThis is why most Chinese characters related to money have the \"shell\" radical. However, seashells also have their problems. If you think you can just pick up any seashell on the beach, congratulations: you're wrong.\n\nHere's a mind-blowing fact: the problem with seashells is that there aren't just a few! Not all seashells can be used as currency; otherwise, a trip to the beach would make you rich overnight. Seashells that can be used as currency have strict standards.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-25T15:28:18.442Z",
+    "createdAt": "2026-01-25T15:28:18.442Z"
+  },
+  {
+    "id": "1769398074399-0",
+    "front": "但是问题来了：怎么找零？\n牛、马、猪都当过货币，它们的缺点很明显：肥瘦不稳定，不方便切割。\n用粮食吧，有保质期，不好保存；用陶器当货币吧，磕磕碰碰，容易坏。\n后来人们想到用贝壳：方便带，能计数，不容易坏，完美!",
+    "back": "But then a problem arose: how to make change?\n\nCows, horses, and pigs had all been used as currency, but their drawbacks were obvious: their fatness was inconsistent, and they were inconvenient to cut.\n\nUsing grain? It had a shelf life and was difficult to preserve. Using pottery as currency? It was prone to chipping and breaking.\n\nLater, people thought of using seashells: easy to carry, could be used for counting, and wouldn't break easily—perfect!",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:27:54.399Z",
+    "createdAt": "2026-01-26T03:27:54.399Z"
+  },
+  {
+    "id": "1769398092068-0",
+    "front": "我们把这些中间物叫作：货币!\n举个例子，村子里大家用小肥羊当货币，场景就是这样的：首先二狗子想要锤子，那就要用鸡去换来羊,二狗子拿着羊，去买锤子。\n因为羊是货币，能换任何东西，所以三胖子拿着羊，想买什么买什么。",
+    "back": "We call these intermediaries: currency! For example, in a village, everyone uses fat sheep as currency. The scenario is like this: First, Er Gouzi wants a hammer, so he needs to exchange a chicken for a sheep. Er Gouzi then uses the sheep to buy the hammer.\n\nBecause the sheep is currency and can be exchanged for anything, San Pangzi can use the sheep to buy whatever he wants.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:28:12.068Z",
+    "createdAt": "2026-01-26T03:28:12.068Z"
+  },
+  {
+    "id": "1769398123199-0",
+    "front": "整个村子都陷入了烦恼，太不方便了，有没有？\n有些聪明人心想，你不跟我换，是因为你不需要我的东西，那有没有一种东西大家都乐意要，还方便携带，可以当成中间物换来换去呢？\n于是大家找了些东西，比如一开始是这些：五谷（农民民族用的多），牲畜（游牧民族用的多）",
+    "back": "The whole village was in trouble; it was so inconvenient, wasn't it?\n\nSome clever people thought, \"You won't trade with me because you don't need my things. Is there something everyone would want, something easy to carry, something we can use as a middleman for trading?\"\n\nSo they found some things, initially these: grains (mostly used by farming peoples), and livestock (mostly used by nomadic peoples).",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:28:43.199Z",
+    "createdAt": "2026-01-26T03:28:43.199Z"
+  },
+  {
+    "id": "1769398151158-0",
+    "front": "我有你想要的，你有我想要的，我们才能愉快地交易，这在传播学里有个专业叫法：双重偶然性。\n但是商品越来越多，大家的需求也越来越千奇百怪，哪有那么巧，对方正好有自己想要的。于是，只能到处跑，到处换。照这样跑下去，估计物物交换产生的不是钱，而是——奥运会",
+    "back": "I need what you want, and you need what I want, for us to have a pleasant transaction. In communication studies, this is called \"double chance.\"\n\nBut with more and more goods available, and people's needs becoming increasingly diverse, it's unlikely that the other party will happen to have exactly what you want. So, people end up running around, exchanging goods everywhere. If this continues, the result of bartering won't be money, but rather—the Olympics.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:29:11.158Z",
+    "createdAt": "2026-01-26T03:29:11.158Z"
+  },
+  {
+    "id": "1769398172288-0",
+    "front": "不过有时候也没那么顺利……\n这两人生动地展示了什么叫把天聊死。二狗子很明显换不到锤子了，但他并不着急，为什么呢？\n二狗子想，只要有肉夹馍就行，于是他又跑去换肉夹馍：鸡换苹果，苹果换袜子，袜子换肉夹馍……\n二狗子经过一番周折后，换来了三胖子想要的肉夹馍。\n这就叫物物交换。",
+    "back": "But sometimes things don't go so smoothly... These two vividly demonstrated what it means to kill a conversation. Er Gouzi clearly wouldn't get the hammer, but he wasn't worried. Why?\n\nEr Gouzi thought, as long as he had a roujiamo (Chinese hamburger), that would be fine. So he went to trade for roujiamo: chicken for apples, apples for socks, socks for roujiamo...\n\nAfter some effort, Er Gouzi finally got the roujiamo that San Pangzi wanted.\n\nThat's called bartering.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:29:32.288Z",
+    "createdAt": "2026-01-26T03:29:32.288Z"
+  },
+  {
+    "id": "1769398187431-0",
+    "front": "翻译成大白话就是：钱打哪儿来的？\n这里混子哥先讲个主流说法：货币起源于物物交换。\n一、实物货币\n经济学家里有个出名的大爷，叫亚当·斯密。\n他讲了个村子里发生的故事：很久很久以前，还没钱的概念，村民二狗子是养\n鸡能手，三胖子是铁锤匠潮人，他们都眼馋对方的东西，怎么办呢？",
+    "back": "In layman's terms: Where does money come from?\n\nHere, let me first give a mainstream explanation: Money originated from barter.\n\nI. Commodity Money\nThere's a famous economist named Adam Smith.\n\nHe told a story about a village: Long, long ago, before the concept of money existed, there was a villager named Er Gouzi who was a skilled chicken farmer, and San Pangzi who was a trendy blacksmith. They both coveted each other's possessions. What did they do?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:29:47.431Z",
+    "createdAt": "2026-01-26T03:29:47.431Z"
+  },
+  {
+    "id": "1769398218100-0",
+    "front": "二、货币的起源：钱打哪儿来的\n在咱们的日常生活中，买东西、上班、结婚生娃、看个“中二病”什么的，都逃不开一个字：钱。\n另外，经济学、金融学这些自带土豪属性的学科，也绕不开钱。先甭跟我扯市场、需求、成本、曲线这些专业词儿，想学好它们，先搞明白这个基础问题——货币的起源。",
+    "back": "II. The Origin of Money: Where Does Money Come From?\n\nIn our daily lives, buying things, going to work, getting married, having children, even watching \"adult entertainment\"—everything revolves around one word: money.\n\nFurthermore, disciplines like economics and finance, which inherently possess a wealthy connotation, also cannot avoid the topic of money. Forget about technical terms like market, demand, cost, and curves; to learn them well, first understand this fundamental question—the origin of money.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:30:18.100Z",
+    "createdAt": "2026-01-26T03:30:18.100Z"
+  },
+  {
+    "id": "1769398233518-0",
+    "front": "于是，在中国，经济有了现在的意思。\n严复曾将其翻译为“生计”，后来因为经济这个词符合时代潮流，就改为了经济。\n兜兜转转，海归的经济一词就占了主流，这个故事可能是要告诉我们：出个国镀镀金还是蛮有用的。",
+    "back": "Thus, in China, \"economy\" acquired its current meaning.\n\nYan Fu initially translated it as \"livelihood,\" but later, because the term \"economy\" aligned with the trends of the times, it was changed to \"economics.\"\n\nThrough various interpretations, the term \"economy\" for overseas returnees has become mainstream. This story might be telling us that going abroad for a degree can be quite useful.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:30:33.518Z",
+    "createdAt": "2026-01-26T03:30:33.518Z"
+  },
+  {
+    "id": "1769398250567-0",
+    "front": "所以这本书里，不妨从生活出发，去了解我们会用到的生活经济常识吧!\n比如这些：缴税，理财，买房，养老。\n搞懂了生活中的经济知识，也许我们不会成为专家，但能明白生活的逻辑，运用这些知识，去解决问题!生活，就是要活明白!",
+    "back": "So let's start with everyday life in this book and learn about the economic common sense we use in our daily lives!\n\nFor example: paying taxes, managing finances, buying a house, and retirement.\n\nUnderstanding economics in daily life may not make us experts, but it will help us understand the logic of life and apply this knowledge to solve problems! Life is about living wisely!",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:30:50.567Z",
+    "createdAt": "2026-01-26T03:30:50.567Z"
+  },
+  {
+    "id": "1769398270199-0",
+    "front": "经济学能教你把手头资源，比如钱、时间，用得更有效。\n所以学经济学就算成不了专家，也能混得更好。\n可这么多科目，想了解它们，该从哪儿下手呢？\n从高大上的理论开始，提高逼格？可在现实生活中，大家经常想知道这些问\n题：\n1.混子，我的工资怎么扣这么多税？\n2.我的200块钱存在哪里合适？\n3.淑芬又催我买房了",
+    "back": "Economics teaches you to use your resources, such as money and time, more effectively.\n\nSo even if you don't become an expert in economics, studying it can still help you succeed.\n\nBut with so many subjects, where do you even begin to understand them?\n\nStart with high-level theories to elevate your status? In real life, people often want to know these questions:\n\n1. Hey, why are so many taxes deducted from my salary?\n\n2. Where's the best place to put my 200 yuan?\n\n3. Shufen is pressuring me to buy a house again.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:31:10.199Z",
+    "createdAt": "2026-01-26T03:31:10.199Z"
+  },
+  {
+    "id": "1769398303883-0",
+    "front": "三、经济的学问\n有了经济，人们就开始研究它，用力一猛，就研究出很多学科，混子哥帮你做\n了张表：经济学 ，理论经济学 ，应用经济学\n政治 ，经济史， 财政学， 金融学， 统计学",
+    "back": "III. The Study of Economics\n\nWith the advent of economics, people began to study it, and with great effort, many disciplines emerged. Here's a table I've compiled for you:\n\nEconomics, Theoretical Economics, Applied Economics\n\nPolitics, Economic History, Public Finance, Finance, Statistics",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:31:43.883Z",
+    "createdAt": "2026-01-26T03:31:43.883Z"
+  },
+  {
+    "id": "1769398345334-0",
+    "front": "于是，在中国，经济有了现在的意思。\n严复曾将其翻译为“生计”，后来因为经济这个词符合时代潮流，就改为了经济。\n兜兜转转，海归的经济一词就占了主流，这个故事可能是要告诉我们：出个国镀镀金还是蛮有用的。",
+    "back": "Thus, in China, \"economy\" acquired its current meaning.\n\nYan Fu initially translated it as \"livelihood,\" but later, because the term \"economy\" aligned with the trends of the times, it was changed to \"economics.\"\n\nThrough various interpretations, the term \"economy\" for overseas returnees has become mainstream. This story might be telling us that going abroad for a degree can be quite useful.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:32:25.334Z",
+    "createdAt": "2026-01-26T03:32:25.334Z"
+  },
+  {
+    "id": "1769398369274-0",
+    "front": "中一西，意思也不同，这俩词是怎么碰撞在一起的呢？\n这就要说到我们爱学习的老邻居日本。日本很早就跑到中国学习，顺便把经济拷贝了一份带回家。\n到清朝时，日本又学习欧洲，搞工业革命，于是把economy翻译成了“经济”。\n后来中国从旧制度中觉醒，新文化运动爆发，引入了很多新词，其中经济也从\n日本海归。\n于是，在中国，经济有了现在的意思。",
+    "back": "The Chinese and Western terms, with their different meanings, how did they come together?\n\nThis brings us to our studious neighbor, Japan. Japan went to China to learn early on, and incidentally copied its economics model back home.\n\nDuring the Qing Dynasty, Japan also learned from Europe, undergoing the Industrial Revolution, and thus translated \"economy\" as \"经济\" (jīngjì).\n\nLater, China awakened from its old system, and the New Culture Movement erupted, introducing many new terms, including \"经济\" (jīngjì), which also returned from Japan.\n\nThus, in China, \"经济\" (jīngjì) acquired its current meaning.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:32:49.274Z",
+    "createdAt": "2026-01-26T03:32:49.274Z"
+  },
+  {
+    "id": "1769398385349-0",
+    "front": "工业雄起，产品丰富，很多人心思活络，不玩生产，玩起了心眼，比如开创了这些行业:生活服务业，商业，金融业。\n看到这里，我们想象一下：农业是骨架，工业填充了血肉，其他行业是各种器\n官，它们一起组成了经济这副躯体。\n原料、产品、服务、钱等资源，都在市场上有条不紊地流动着，去到它们能实\n现价值的地方，这就是咱们熟悉的经济的大概。",
+    "back": "With the rise of industry and the abundance of products, many people with active minds turned away from production and began to engage in strategic thinking, creating industries such as consumer services, commerce, and finance.\n\nTo illustrate this, imagine agriculture as the skeleton, industry as the flesh and blood, and other industries as the organs; together they form the body of the economy.\n\nRaw materials, products, services, and money flow smoothly in the market, reaching where they can realize their value—this is the general outline of the economy as we know it.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:33:05.349Z",
+    "createdAt": "2026-01-26T03:33:05.349Z"
+  },
+  {
+    "id": "1769398429758-0",
+    "front": "在中国，经济这个词出现于东晋，是经世济民等词的浓缩，这格局就大了：国家大事统统管，搂起袖子加油干。",
+    "back": "In China, the term \"economy\" appeared during the Eastern Jin Dynasty and is a condensation of terms like \"managing the world and benefiting the people,\" which implies a broader scope: managing all national affairs and working hard with sleeves rolled up.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:33:49.758Z",
+    "createdAt": "2026-01-26T03:33:49.758Z"
+  },
+  {
+    "id": "1769398474986-0",
+    "front": "二、 “经济”这个词是咋来的\n其实经济这个词，一开始的意思跟现在差了八条街。想知道它咋来的，咱得记住三个地方：欧洲，中国，日本。\n现在的经济一词，是由英文economy翻译过来的，最早来源于古希腊语。",
+    "back": "II. Where Did the Word \"Economy\" Come From?\n\nActually, the word \"economy\" originally meant something completely different from what it means today. To understand its origin, we need to remember three places: Europe, China, and Japan.\n\nThe modern word \"economy\" is a translation of the English word \"economy,\" which itself originated from ancient Greek.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:34:34.986Z",
+    "createdAt": "2026-01-26T03:34:34.986Z"
+  },
+  {
+    "id": "1769398498957-0",
+    "front": "人们创造了机器，大把大把的产品从工厂进入了家里，生活水平哇哇提高，消费又推动生产力升级。这就是我们说的经济发展。所以姑娘们，看明白了吧，以后男朋友不给你清空购物车，就把这本书甩给他!",
+    "back": "People created machines, and countless products flowed from factories into homes, dramatically improving living standards. Consumption, in turn, drove further upgrades in productivity. This is what we call economic development. So girls, do you understand now? If your boyfriend doesn't clear your shopping cart, just throw this book at him!",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:34:58.957Z",
+    "createdAt": "2026-01-26T03:34:58.957Z"
+  },
+  {
+    "id": "1769398522366-0",
+    "front": "生产工具迎来整容式升级：珍妮纺织机，蒸汽机，抽水马桶。\n大家造东西的效率高了，方便了，花样也多了。想清洁牙齿，就有人发明牙刷；想少走路，就有人发明汽车。科技也被推着进步，农业经济把“棒”交到了工业经济手里",
+    "back": "Production tools underwent a radical upgrade: the spinning jenny, the steam engine, and the flush toilet.\n\nPeople became more efficient, more convenient, and more creative in manufacturing. To clean teeth, someone invented the toothbrush; to walk less, someone invented the car. Technology was also propelled forward, and the agricultural economy passed the baton to the industrial economy.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:35:22.366Z",
+    "createdAt": "2026-01-26T03:35:22.366Z"
+  },
+  {
+    "id": "1769398547132-0",
+    "front": "阶段 3： 工业经济\n时光飞逝，岁月如梭，人类在和自己死磕的路上，越来越厉害：\n房子大了，人多了，大家开始不满足于眼前的苟且，追求起了诗和远方的钢铁。\n翻译成大白话就是：需求多了，产能跟不上，于是人类迎来了工业革命",
+    "back": "Phase 3: Industrial Economy Time flies, and humanity, in its relentless struggle against itself, has become increasingly formidable: houses have grown larger, populations have increased, and people have grown dissatisfied with the mundane realities of daily life, pursuing the ideals of steel and the distant horizon.\n\nIn plain terms: demand exceeded production capacity, thus ushering in the Industrial Revolution.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:35:47.132Z",
+    "createdAt": "2026-01-26T03:35:47.132Z"
+  },
+  {
+    "id": "1769398563603-0",
+    "front": "记住了，这是重点，人类经济就是在重复交易里建立起来的，起步是农业经济。\n粮食多了，能养活很多闲人，有人不擅长种地，但手活不错，脑袋灵光，于是\n出现了不同的职业分工：这就是农业的孩子——手工业。",
+    "back": "Remember this, this is important: human economies are built upon repeated transactions, starting with agricultural economies.\n\nWith abundant food, many idle people could be fed. Some weren't good at farming, but they were skilled with their hands and quick-witted, thus\n\ndifferent occupational divisions emerged: this is the offspring of agriculture—handicrafts.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:36:03.603Z",
+    "createdAt": "2026-01-26T03:36:03.603Z"
+  },
+  {
+    "id": "1769398586957-0",
+    "front": "开个玩笑。\n于是大家就开始物物交换，社会嗷嗷向前发展，东西也变多了，交换频繁，规模越来越大。\n二狗子换三胖子的鸡翅，这就是经济里最简单的一个基础行为：交易。\n交易多了，市场就大了，货币随之出现，资源就这么流动起来。没错，经济就这样出现了。",
+    "back": "Just kidding.\n\nSo everyone started bartering, society progressed rapidly, goods became more plentiful, exchanges became more frequent and larger-scale.\n\nTwo dogs trading for three fat men's chicken wings—this is the simplest, most basic behavior in economics: trade.\n\nMore trade leads to a larger market, currency emerges, and resources begin to flow. Yes, that's how the economy came into being.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:36:26.957Z",
+    "createdAt": "2026-01-26T03:36:26.957Z"
+  },
+  {
+    "id": "1769398616259-0",
+    "front": "这些余粮，就是大家的财产，我们也可以将之理解成经济学里的资源。\n但每个人手里的资源都不一样，比如二狗子有麦辣鸡腿堡，三胖子有香辣鸡\n翅，永强有薯条可乐。\n要是二狗子需要鸡翅薯条可乐，咋办？",
+    "back": "This surplus food is everyone's property, which we can understand as resources in economics.\n\nBut everyone has different resources. For example, Er Gouzi has a spicy chicken burger, San Pangzi has spicy chicken wings, and Yong Qiang has fries and cola.\n\nWhat if Er Gouzi needs chicken wings, fries, and cola?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:36:56.259Z",
+    "createdAt": "2026-01-26T03:36:56.259Z"
+  },
+  {
+    "id": "1769398688644-0",
+    "front": "阶段 2： 农业经济\n人类开始种粮食，还学会了使用工具，这种能力，就是最早的生产力。\n渐渐地，人类停下闯荡自然的脚步，定居下来，形成部落。从此以后，人类变\n成了食物的生产者，不光能吃饱，还能吃撑。\n甚至有了余粮!",
+    "back": "Phase 2: Agricultural Economy\nHumans began cultivating crops and learned to use tools; this ability was the earliest form of productivity.\n\nGradually, humans stopped their arduous exploration of nature, settled down, and formed tribes. From then on, humans became producers of food, not only able to eat their fill but also to eat to their heart's content.\n\nThey even had surplus grain!",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:38:08.644Z",
+    "createdAt": "2026-01-26T03:38:08.644Z"
+  },
+  {
+    "id": "1769398714628-0",
+    "front": "但有时候拼了命，也只够吃几顿鸭脖。哎呀，做个原始人好累有木有？\n不过，上帝听到了人类的吐槽，马上送来了一个神奇的东西：种子。\n于是人类从到处追长毛象、翻垃圾桶，变成了定居下来种地，搞农业，这叫农业革命。",
+    "back": "But sometimes, even with all their hard work, they could only afford a few meals of duck necks. Ugh, being a caveman must be exhausting, right?\n\nHowever, God heard humanity's complaints and immediately sent a magical thing: seeds.\n\nSo, humanity went from chasing mammoths and rummaging through garbage cans to settling down, farming, and engaging in agriculture—this is called the Agricultural Revolution.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:38:34.628Z",
+    "createdAt": "2026-01-26T03:38:34.628Z"
+  },
+  {
+    "id": "1769398735346-0",
+    "front": "阶段 1：原始社会\n原始人胸毛长、见识短，没啥知识储备，几百万年里，没什么追求，天天想的\n就是填饱肚子，谈不上什么经济，像样的活动就这两项：采集和狩猎",
+    "back": "Stage 1: Primitive Society\nPrimitive humans had long chest hair, limited knowledge, and little worldly experience. For millions of years, they had few ambitions; their daily focus was simply on filling their stomachs. Economic development was nonexistent, and their main activities were gathering and hunting.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:38:55.346Z",
+    "createdAt": "2026-01-26T03:38:55.346Z"
+  },
+  {
+    "id": "1769398764137-0",
+    "front": "一、经济起源\n首先，经济是什么？\n简单地讲，就是资源最优化配置。比如一瓶水，只有到口渴的人手里，价值才能发挥到最大。\n然后，让咱们回到经济诞生的时刻，看看它的心路历程。",
+    "back": "I. The Origins of the Economy\n\nFirst, what is the economy?\n\nSimply put, it's the optimal allocation of resources. For example, a bottle of water only reaches its maximum value when it reaches someone who is thirsty.\n\nNow, let's go back to the moment the economy was born and examine its development.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:39:24.137Z",
+    "createdAt": "2026-01-26T03:39:24.137Z"
+  },
+  {
+    "id": "1769398785872-0",
+    "front": "恭喜你，一不小心就看懂了亚当·斯密的隐喻——看不见的手。\n看明白了吧，如果我们把人类社会比作烤串，那经济的作用，就是这根签子。\n贯穿始终，支撑全局。\n如果我们要想搞明白人类是怎么活成这样的、世界是怎么运转起来的，就要跟\n着混子哥，先搞明白这个问题：\n经济是怎么来的？",
+    "back": "Congratulations! You've inadvertently grasped Adam Smith's metaphor—the invisible hand.\n\nSee? If we compare human society to a skewer, then the economy is the skewer.\n\nIt runs throughout, supporting the whole.\n\nIf we want to understand how humanity has become what it is, and how the world operates, we need to follow along with this guy and first understand this question: Where does the economy come from?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:39:45.872Z",
+    "createdAt": "2026-01-26T03:39:45.872Z"
+  },
+  {
+    "id": "1769398799121-0",
+    "front": "其实很大程度是经济原因。官府横征暴敛，征的是税，敛的是老百姓财产。",
+    "back": "In reality, the main reason is economic. The government levies exorbitant taxes, but what it collects is the wealth of ordinary people.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:39:59.121Z",
+    "createdAt": "2026-01-26T03:39:59.121Z"
+  },
+  {
+    "id": "1769398820063-0",
+    "front": "再比如个人和市场：\n烧烤店师傅起早贪黑提供夜宵服务，是因为有钱赚。\n公司研发减肥产品，是因为市场有这个刚需，利润丰富。\n有些经济学家就觉得，市场上的产品和服务，大多是受利益驱使的。在利益的\n驱使下，经济就自行运转开了。",
+    "back": "Take individuals and the market as another example: Barbecue restaurant chefs work long hours providing late-night snacks because it's profitable.\n\nCompanies develop weight-loss products because there's a strong market demand and high profits.\n\nSome economists believe that most products and services in the market are driven by profit. Driven by profit, the economy operates on its own.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:40:20.063Z",
+    "createdAt": "2026-01-26T03:40:20.063Z"
+  },
+  {
+    "id": "1769398868563-0",
+    "front": "微观方面\n无论你是谁，是哪里人，无论你喜欢诗词歌赋还是地理生物，只要你活着，就\n逃不开经济。\n比如牛顿：\n你只知道他是个物理学家，却不知道他还是英国铸币厂高管，提出了金本位",
+    "back": "On a micro level:\nNo matter who you are, where you're from, whether you prefer poetry, literature, geography, or biology, as long as you're alive, you can't escape economics.\n\nTake Newton, for example:\nYou only know him as a physicist, but you may not know that he was also a high-ranking official at the British Mint and the one who proposed the gold standard.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:41:08.563Z",
+    "createdAt": "2026-01-26T03:41:08.563Z"
+  },
+  {
+    "id": "1769398927566-0",
+    "front": "为什么这么说呢？\n1、宏观方面\n不管你愿不愿意承认，历史上没有一场仗是因为爱和正义打起来的，所有的流血背后，深层次的原因都是经济。比如美国南北战争。南方种植园经济出口棉花,进口日用品,所以要求国家降关税。\n北方工业化模式怕外国货抢生意,所以要求国家提关税。",
+    "back": "Why do I say this?\n\n1. Macroeconomic Aspects\nWhether you like it or not, no war in history has ever been fought out of love and justice. Behind every act of bloodshed, the deeper reason is economic. Take the American Civil War, for example. The Southern plantation economy exported cotton and imported daily necessities, so it demanded that the government lower tariffs.\n\nThe Northern industrialization model feared that foreign goods would steal its business, so it demanded that the government raise tariffs.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:42:07.566Z",
+    "createdAt": "2026-01-26T03:42:07.566Z"
+  },
+  {
+    "id": "1769398957337-0",
+    "front": "再比如中国古代农民起义，\n表面上是政治原因，\n其实很大程度是经济原因。官府横征暴敛，征的是税，敛的是老百姓财产。\n想象一下，你家的钱全被皇帝收走去泡妹子了，你会咋做？",
+    "back": "Take, for example, peasant uprisings in ancient China. While ostensibly driven by political reasons, they were largely rooted in economic ones. The government levied exorbitant taxes, seizing the wealth of ordinary people.\n\nImagine the emperor taking all your money to seduce women—what would you do?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:42:37.337Z",
+    "createdAt": "2026-01-26T03:42:37.337Z"
+  },
+  {
+    "id": "1769398979692-0",
+    "front": "经济问题没谈拢，南北方一言不合杠上了，后来就发生了南北战争。\n比如第二次世界大战：\n典型的全球经济多米诺，美国经济歇菜，影响了世界格局",
+    "back": "Economic issues couldn't be resolved, and the North and South clashed, eventually leading to the Civil War.\n\nFor example, World War II: a classic example of a global economic domino effect, the collapse of the US economy impacted the world order.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:42:59.692Z",
+    "createdAt": "2026-01-26T03:42:59.692Z"
+  },
+  {
+    "id": "1769399049099-0",
+    "front": "人类社会从来都是各种知识的大乱炖，科学、人文、经济、历史等，无论从哪条线去了解人类，都是一场费鞋底的知识马拉松：",
+    "back": "Human society has always been a chaotic hodgepodge of various kinds of knowledge, including science, humanities, economics, and history. No matter which line you take to understand humanity, it's a marathon of knowledge that will wear you out.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:44:09.099Z",
+    "createdAt": "2026-01-26T03:44:09.099Z"
+  },
+  {
+    "id": "1769399075281-0",
+    "front": "关键是知识的海洋有太多航线，一不留神你就撞了南墙。\n不过混子哥觉得，只要抓住经济这一个线头，就能扒掉整个人类历史的毛裤。\n因为你会发现：人类历史就是一部经济史",
+    "back": "The key is that the ocean of knowledge has too many routes, and you can easily run into a wall if you're not careful.\n\nHowever, I think that as long as you grasp the thread of economics, you can peel back the layers of all human history.\n\nBecause you'll find that: human history is essentially an economic history.",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:44:35.281Z",
+    "createdAt": "2026-01-26T03:44:35.281Z"
+  },
+  {
+    "id": "1769399108981-0",
+    "front": "开篇：我们为什么要读经济学",
+    "back": "Introduction: Why should we study economics?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:45:08.981Z",
+    "createdAt": "2026-01-26T03:45:08.981Z"
+  },
+  {
+    "id": "1769400000016-0",
+    "front": "在全球化不可逆转的趋势下，文化认同的同质化已成为社会学家关注的焦点。",
+    "back": "Under the inexorable trend of globalisation, the homogenisation of cultural identities has become a focal point of concern for sociologists.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T07:32:49.169Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000017-0",
+    "front": "在技术创新与伦理约束之间取得平衡，仍然是当代立法者面临的一项艰巨挑战。",
+    "back": "Striking a balance between technological innovation and ethical constraints remains a formidable challenge for contemporary legislators.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T09:18:46.243Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000018-0",
+    "front": "自然资源的枯竭与工业化国家不可持续的消费模式有着千丝万缕的联系。",
+    "back": "The depletion of natural resources is inextricably linked to the unsustainable consumption patterns of industrialised nations.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T10:36:00.301Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000019-0",
+    "front": "城市扩张经常侵蚀乡村景观，导致土著社区的流离失所。",
+    "back": "Urban expansion frequently encroaches upon rural landscapes, leading to the displacement of indigenous communities.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T11:25:04.484Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000020-0",
+    "front": "预防性医疗措施比针对慢性病的高强度医疗治疗更具成本效益。",
+    "back": "Preventive healthcare measures are far more cost-effective than intensive medical treatments for chronic diseases.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T12:36:30.505Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000021-0",
+    "front": "政府对基础研究的拨款不足，可能会抑制长期的科技突破。",
+    "back": "Insufficient government funding for basic research may stifle long-term scientific and technological breakthroughs.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T03:39:45.872Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000022-0",
+    "front": "历史遗迹的保护在追求现代化进程中常常被视为一种经济负担。",
+    "back": "The preservation of historical sites is often perceived as an economic burden in the pursuit of modernisation.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T13:07:27.985Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000023-0",
+    "front": "尽管广告能促进消费，但它也常因操纵公众欲望而受到批评。",
+    "back": "Although advertising stimulates consumption, it is frequently criticised for manipulating public desires.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T13:33:54.868Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000024-0",
+    "front": "普及初等教育是打破贫困代际传递循环的最有效手段。",
+    "back": "Universal primary education is the most effective means of breaking the cycle of intergenerational poverty.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T17:09:16.496Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000025-0",
+    "front": "由于缺乏明确的法律框架，基因工程的伦理影响仍然存在争议。",
+    "back": "The ethical implications of genetic engineering remain contentious due to the absence of a clear legal framework.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T17:43:20.556Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000026-0",
+    "front": "旅游业的过度扩张可能会导致脆弱生态系统的不可逆退化。",
+    "back": "The over-expansion of tourism can lead to the irreversible degradation of fragile ecosystems.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-27T17:43:24.131Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000027-0",
+    "front": "通过征收燃油税，政府可以有效遏制私家车在市中心的过度使用。",
+    "back": "By imposing fuel taxes, the government can effectively curb the excessive use of private cars in city centres.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-28T08:39:52.800Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000028-0",
+    "front": "公共交通基础设施的完善程度直接影响到城市居民的通勤效率。",
+    "back": "The proficiency of public transport infrastructure directly influences the commuting efficiency of urban residents.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-28T12:18:49.087Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000029-0",
+    "front": "随着零工经济的兴起，劳动者面临着更高的职业不确定性和缺乏福利保障的问题。",
+    "back": "With the rise of the gig economy, workers face heightened career instability and a lack of social security benefits.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-29T10:24:20.927Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000030-0",
+    "front": "对人工智能潜在歧视风险的担忧，催生了对算法透明度的迫切要求。",
+    "back": "Concerns regarding the potential discriminatory risks of AI have prompted an urgent demand for algorithmic transparency.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-29T10:24:22.093Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000031-0",
+    "front": "媒体不仅反映社会现状，而且在很大程度上塑造了公众对全球议题的看法。",
+    "back": "The media not only reflects societal conditions but also to a large extent shapes public perceptions of global issues.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-29T12:40:29.902Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000032-0",
+    "front": "税收制度的改革应当旨在促进社会公平，同时不损害企业的创新动力。",
+    "back": "Reforms to the taxation system should aim to promote social equity without undermining corporate incentives for innovation.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-29T17:20:23.199Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000033-0",
+    "front": "跨文化交流的增加有助于消除偏见，但在某些情况下也会加剧文化冲突。",
+    "back": "Increased intercultural exchange helps dispel prejudices, but in some cases, it can exacerbate cultural conflicts.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-29T17:42:42.416Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000034-0",
+    "front": "在人口老龄化的背景下，现行的养老金分配体系面临着前所未有的财政压力。",
+    "back": "Against the backdrop of an ageing population, current pension distribution systems face unprecedented fiscal pressure.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-30T13:15:27.619Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000035-0",
+    "front": "由于缺乏明确的监管政策，在线加密货币市场极易受到欺诈行为的攻击。",
+    "back": "The online cryptocurrency market is highly vulnerable to fraudulent activities due to the lack of explicit regulatory policies.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-30T13:16:21.153Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000036-0",
+    "front": "城市贫民窟的兴起与不均衡的区域经济发展水平密切相关。",
+    "back": "The emergence of urban slums is closely correlated with uneven levels of regional economic development.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-31T08:01:15.905Z",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1769400000037-0",
+    "front": "强制垃圾分类被视为减少环境污染和提高资源回收率的一项关键举措。",
+    "back": "Mandatory waste sorting is regarded as a key initiative to reduce environmental pollution and enhance resource recycling rates.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-31T10:39:01.973Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 10
+  },
+  {
+    "id": "1769400000038-0",
+    "front": "在知识经济时代，人力资本的积累已成为驱动国民经济增长的核心引擎。",
+    "back": "In the era of the knowledge economy, the accumulation of human capital has become the core engine driving national economic growth.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-31T11:08:55.674Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 10
+  },
+  {
+    "id": "1769400000039-0",
+    "front": "尽管远程办公提高了灵活性，但它也可能导致员工社交孤立和团队凝聚力下降。",
+    "back": "While telecommuting enhances flexibility, it may also lead to social isolation and a decline in team cohesion among employees.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-31T12:09:09.353Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 11
+  },
+  {
+    "id": "1769400000040-0",
+    "front": "为了缓解城市交通拥堵，政府必须优先发展绿色低碳的轨道交通系统。",
+    "back": "To alleviate urban traffic congestion, the government must prioritise the development of green, low-carbon rail transit systems.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-31T15:08:37.287Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 26
+  },
+  {
+    "id": "1769400000041-0",
+    "front": "保护知识产权对于激发科学共同体的创新热情和保障研究成果至关重要。",
+    "back": "Protecting intellectual property rights is crucial for stimulating the innovative enthusiasm of the scientific community and safeguarding research findings.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-31T15:48:55.882Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 21
+  },
+  {
+    "id": "1769400000042-0",
+    "front": "由于气候变化的影响，极地冰盖的快速融化对海平面上升构成了直接威胁。",
+    "back": "Due to the impact of climate change, the rapid melting of polar ice caps poses a direct threat to rising sea levels.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-31T18:05:24.254Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 18
+  },
+  {
+    "id": "1769400000043-0",
+    "front": "普及性别平等观念是实现社会可持续发展和保障基本人权的关键一步。",
+    "back": "Promoting gender equality concepts is a critical step towards achieving sustainable social development and safeguarding fundamental human rights.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-31T18:49:40.660Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 7
+  },
+  {
+    "id": "1769400000044-0",
+    "front": "尽管网络游戏能缓解压力，但过度沉溺往往会对青少年的学业和社交造成负面影响。",
+    "back": "Although online games can alleviate stress, excessive indulgence often exerts negative impacts on teenagers' academic performance and social lives.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-01T09:55:09.147Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 21
+  },
+  {
+    "id": "1769400000045-0",
+    "front": "政府应建立完善的职业培训机制，以帮助在工业结构调整中失业的工人实现再就业。",
+    "back": "Governments should establish robust vocational training mechanisms to assist workers displaced during industrial restructuring in achieving re-employment.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-01T15:04:05.573Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 23
+  },
+  {
+    "id": "1769400000046-0",
+    "front": "在多元文化社会中，对少数群体习俗的尊重是维持社会和谐稳定的基石。",
+    "back": "In a multicultural society, respect for the customs of minority groups is the cornerstone for maintaining social harmony and stability.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-01T16:56:00.484Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 23
+  },
+  {
+    "id": "1769400000047-0",
+    "front": "对濒危物种栖息地的非法侵占，是导致生物多样性锐减的首要人为因素。",
+    "back": "The illegal encroachment on the habitats of endangered species is the primary anthropogenic factor contributing to the sharp decline in biodiversity.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-02T09:56:28.943Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 20
+  },
+  {
+    "id": "1769400000048-0",
+    "front": "由于缺乏明确的责任划分机制，跨国污染问题的法律治理仍然极具挑战性。",
+    "back": "The legal governance of transboundary pollution remains highly challenging due to the absence of a clear mechanisms for allocating responsibility.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-02T10:35:46.135Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 21
+  },
+  {
+    "id": "1769400000049-0",
+    "front": "将传统工艺与现代设计理念相结合，是复兴非物质文化遗产的一条有效途径。",
+    "back": "Integrating traditional craftsmanship with modern design concepts is an effective path for the revitalisation of intangible cultural heritage.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-02T16:01:22.972Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 20,
+    "dailySuccess": {
+      "date": "2026-02-02",
+      "count": 20
+    }
+  },
+  {
+    "id": "1769400000050-0",
+    "front": "为了确保算法公平性，必须在机器学习模型的训练阶段引入严格的审计程序。",
+    "back": "To ensure algorithmic fairness, rigorous auditing procedures must be introduced during the training phase of machine learning models.",
+    "tags": [
+      "Hell-Level"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-03T10:26:34.615Z",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "successCount": 20,
+    "dailySuccess": {
+      "date": "2026-02-03",
+      "count": 20
+    }
+  },
+  {
+    "id": "1769400000051-0",
+    "front": "对青少年犯罪的改造应优先于惩罚，因为年轻的罪犯往往具有更高的可塑性。",
+    "back": "The rehabilitation of juvenile delinquents should take precedence over punishment, as young offenders often possess a higher degree of malleability.",
+    "tags": [
+      "Hell-Level",
+      "Crime"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000052-0",
+    "front": "太空探索不仅是科学上的好奇心，更是人类在地球资源枯竭后寻求生存的必要手段。",
+    "back": "Space exploration is not merely a scientific curiosity but a necessary means for human survival following the depletion of Earth's resources.",
+    "tags": [
+      "Hell-Level",
+      "Space"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000053-0",
+    "front": "政府对艺术的资助经常引发争议，纳税人往往质疑其在经济困难时期的必要性。",
+    "back": "Government subsidies for the arts frequently spark controversy, with taxpayers often questioning their necessity during times of economic hardship.",
+    "tags": [
+      "Hell-Level",
+      "Art"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000054-0",
+    "front": "职场中的玻璃天花板现象仍然阻碍着女性晋升到高层管理职位。",
+    "back": "The glass ceiling phenomenon in the workplace continues to impede women from ascending to senior management positions.",
+    "tags": [
+      "Hell-Level",
+      "Society"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000055-0",
+    "front": "尽管电子书日益普及，但实体书提供的触觉体验是数字格式无法复制的。",
+    "back": "Despite the growing popularity of e-books, the tactile experience provided by physical books is something digital formats cannot replicate.",
+    "tags": [
+      "Hell-Level",
+      "Technology"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000056-0",
+    "front": "大规模的城市化导致了社区纽带的瓦解，加剧了现代人的孤独感。",
+    "back": "Large-scale urbanization has led to the disintegration of community bonds, exacerbating the sense of isolation among modern individuals.",
+    "tags": [
+      "Hell-Level",
+      "Urbanization"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000057-0",
+    "front": "广告不仅告知消费者产品信息，还在潜意识层面塑造了我们的消费价值观。",
+    "back": "Advertising not only informs consumers about products but also shapes our consumption values at a subconscious level.",
+    "tags": [
+      "Hell-Level",
+      "Media"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000058-0",
+    "front": "基因编辑技术的突破虽然治愈了遗传疾病，但也引发了关于“设计婴儿”的伦理恐慌。",
+    "back": "While breakthroughs in gene-editing technology have cured genetic diseases, they have also triggered ethical panic regarding 'designer babies'.",
+    "tags": [
+      "Hell-Level",
+      "Science"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000059-0",
+    "front": "实行更严格的枪支管制法律是遏制暴力犯罪率上升的必要步骤。",
+    "back": "Implementing stricter gun control laws is a necessary step to curb the rising rate of violent crime.",
+    "tags": [
+      "Hell-Level",
+      "Law"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000060-0",
+    "front": "博物馆应当免费向公众开放，因为它们是保存国家文化遗产的重要机构。",
+    "back": "Museums should be open to the public free of charge, as they are vital institutions for preserving national cultural heritage.",
+    "tags": [
+      "Hell-Level",
+      "Culture"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000061-0",
+    "front": "全球变暖导致的极端天气事件频发，迫使各国重新评估其灾害应对机制。",
+    "back": "The frequent occurrence of extreme weather events caused by global warming compels nations to reassess their disaster response mechanisms.",
+    "tags": [
+      "Hell-Level",
+      "Environment"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000062-0",
+    "front": "名人隐私权的边界常常变得模糊，因为公众认为名气伴随着被审视的义务。",
+    "back": "The boundaries of celebrity privacy often become blurred, as the public believes that fame comes with the obligation to be scrutinised.",
+    "tags": [
+      "Hell-Level",
+      "Media"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000063-0",
+    "front": "动物实验在医学研究中的伦理正当性受到越来越多的动物权益保护者的挑战。",
+    "back": "The ethical justification of animal testing in medical research is increasingly challenged by animal rights activists.",
+    "tags": [
+      "Hell-Level",
+      "Ethics"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000064-0",
+    "front": "在招聘过程中，潜意识偏见可能会导致优秀但非典型的候选人被不公平地淘汰。",
+    "back": "During the recruitment process, subconscious bias may lead to the unfair rejection of excellent but atypical candidates.",
+    "tags": [
+      "Hell-Level",
+      "Work"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000065-0",
+    "front": "过度依赖外国进口粮食会严重削弱一个国家在发生地缘政治危机时的粮食安全。",
+    "back": "Over-reliance on foreign food imports can severely undermine a nation's food security in the event of a geopolitical crisis.",
+    "tags": [
+      "Hell-Level",
+      "Politics"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000066-0",
+    "front": "义务社区服务不仅能惩罚轻微罪犯，还能培养他们的社会责任感。",
+    "back": "Mandatory community service serves not only to punish minor offenders but also to cultivate their sense of social responsibility.",
+    "tags": [
+      "Hell-Level",
+      "Crime"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000067-0",
+    "front": "学术抄袭的泛滥部分归因于当今教育体系中过度的竞争压力。",
+    "back": "The prevalence of academic plagiarism is partly attributed to the excessive competitive pressure within today's educational system.",
+    "tags": [
+      "Hell-Level",
+      "Education"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000068-0",
+    "front": "虽然快餐业提供了便捷，但它也加剧了全球性的肥胖流行病。",
+    "back": "While the fast-food industry offers convenience, it has also fueled the global obesity epidemic.",
+    "tags": [
+      "Hell-Level",
+      "Health"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000069-0",
+    "front": "有效的公共交通系统是减少城市空气污染和缓解交通拥堵的先决条件。",
+    "back": "An effective public transport system is a prerequisite for reducing urban air pollution and alleviating traffic congestion.",
+    "tags": [
+      "Hell-Level",
+      "Urban"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1769400000070-0",
+    "front": "由于缺乏面对面的互动，社交媒体上的沟通往往缺乏情感深度和细微差别。",
+    "back": "Due to the lack of face-to-face interaction, communication on social media often lacks emotional depth and nuance.",
+    "tags": [
+      "Hell-Level",
+      "Society"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-01-26T17:00:00.000Z",
+    "createdAt": "2026-01-26T17:00:00.000Z"
+  },
+  {
+    "id": "1770558479896-0",
+    "front": "社会保障制度是如何产生的？\n\n故事是这样的：在16、17世纪的英国，土地匮乏，贵族们骑着骏马四处征地，侵占土地——这一现象被称为圈地运动。\n\n他们征地是为了什么？为了养羊！\n\n因为当时英国的纺织业蓬勃发展，利润丰厚！随着人们纷纷养羊，耕地所剩无几。英国的农民们该怎么办呢？",
+    "back": "How did the social security system come about?\n\nThe story goes like this: In 16th and 17th century England, land was scarce, and nobles rode their horses to seize land—a phenomenon known as the enclosure movement.\n\nWhy did they seize land? To raise sheep!\n\nBecause at the time, England's textile industry was booming and highly profitable! As people began raising sheep, arable land became scarce. What were the English farmers supposed to do?",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-08T13:47:59.896Z",
+    "createdAt": "2026-02-08T13:47:59.896Z"
+  },
+  {
+    "id": "1770634357412-0",
+    "front": "另一种货币起源学说。\n前面的故事，你多少也听过，但混子哥要讲另一种说法：钱源于债务!\n\n因为人类学家发现了很多证据，研究了半天，得出个结论：这种物物交换的社会是不存在的!\n据说，后来亚当·斯密也承认，这个村子，是自己开脑洞编的……\n因此，有些经济学家提出一个观点：钱来源于欠条!",
+    "back": "Another Theory of the Origin of Money.\n\nYou've probably heard the previous story, but I'm going to tell you another one: money originated from debt!\n\nBecause anthropologists have discovered a lot of evidence and, after much research, concluded that such a barter society doesn't exist!\n\nIt's said that Adam Smith later admitted that this village was just a figment of his imagination…\n\nTherefore, some economists have proposed the view that money originated from IOUs!",
+    "tags": [
+      "Article"
+    ],
+    "image": "",
+    "step": 0,
+    "isGraduated": false,
+    "interval": 0,
+    "dueDate": "2026-02-09T10:52:37.412Z",
+    "createdAt": "2026-02-09T10:52:37.412Z"
+  }
+]

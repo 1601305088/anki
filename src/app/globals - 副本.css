@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  background-color: #050505;
+  color: #ffffff;
+}
+
+body {
+  background-color: #050505; /* 强制黑色背景 */
+  font-family: 'Courier New', monospace; /* 强制黑客字体 */
+}
+
+/* 滚动条隐藏 */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
